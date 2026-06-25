@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439031",
+    "name": "Regular Customer",
+    "rating": 5,
+    "comment": "These are the best headphones I have ever owned! The noise cancellation is unreal.",
+    "user": "507f1f77bcf86cd799439012",
+    "product": "507f1f77bcf86cd799439021",
+    "createdAt": "2026-06-23T22:04:18.585Z",
+    "updatedAt": "2026-06-23T22:04:18.585Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439032",
+    "name": "Regular Customer",
+    "rating": 4,
+    "comment": "Amazing watch. Battery life lasts around 5 days with continuous tracking.",
+    "user": "507f1f77bcf86cd799439012",
+    "product": "507f1f77bcf86cd799439022",
+    "createdAt": "2026-06-23T22:04:18.585Z",
+    "updatedAt": "2026-06-23T22:04:18.585Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439033",
+    "name": "Shop Admin",
+    "rating": 5,
+    "comment": "Very solid canvas material and the leather detailing is high quality.",
+    "user": "507f1f77bcf86cd799439011",
+    "product": "507f1f77bcf86cd799439026",
+    "createdAt": "2026-06-23T22:04:18.585Z",
+    "updatedAt": "2026-06-23T22:04:18.585Z"
+  }
+]

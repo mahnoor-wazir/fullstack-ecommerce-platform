@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439011",
+    "name": "Shop Admin",
+    "email": "admin@store.com",
+    "password": "$2a$10$MUxr5VdPnKsUHxwYBZFkfuDv24jxtHU9Q8F/wr8T3UASwNVYkI.nO",
+    "isAdmin": true,
+    "createdAt": "2026-06-23T22:04:18.582Z",
+    "updatedAt": "2026-06-23T22:04:18.585Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439012",
+    "name": "Regular Customer",
+    "email": "user@store.com",
+    "password": "$2a$10$MUxr5VdPnKsUHxwYBZFkfua5w6yocOgeINqHT1Z2qnzDGogcO9w5S",
+    "isAdmin": false,
+    "createdAt": "2026-06-23T22:04:18.585Z",
+    "updatedAt": "2026-06-23T22:04:18.585Z"
+  }
+]
